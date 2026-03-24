@@ -1,0 +1,52 @@
+:root {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { text-decoration: none; color: #1d4ed8; }
+
+.logo-wrap { display: flex; align-items: center; gap: .65rem; }
+.logo-badge {
+  width: 2.2rem; height: 2.2rem; border-radius: .55rem;
+  display: grid; place-items: center; font-weight: 700;
+  color: #fff; background: linear-gradient(145deg, #22c55e, #2563eb, #fb923c);
+}
+.logo-title { margin: 0; color: #0b3a8b; font-size: 1.4rem; font-weight: 900; }
+.logo-tagline { margin: 0; color: #64748b; font-size: .82rem; }
+
+.screen-root { min-height: 100vh; display: grid; grid-template-columns: 260px 1fr; }
+.screen-root.section-public { grid-template-columns: 1fr; }
+.section-nav { background: #fff; border-right: 1px solid #e2e8f0; padding: 1rem; display: grid; gap: .5rem; align-content: start; }
+.section-nav h3 { margin: .3rem 0 .7rem; font-size: 1rem; color: #334155; }
+.section-nav a { padding: .55rem .65rem; border-radius: .5rem; color: #334155; }
+.section-nav a.router-link-exact-active { background: #dbeafe; color: #1e3a8a; font-weight: 700; }
+
+.screen-content { padding: 1.1rem 1.4rem; }
+.screen-header { display: flex; gap: .9rem; align-items: flex-start; margin-bottom: 1rem; }
+.eyebrow { margin: 0 0 .25rem; color: #0ea5e9; font-size: .86rem; font-weight: 700; text-transform: uppercase; }
+h1 { margin: 0 0 .2rem; font-size: 1.6rem; }
+.subtitle { margin: 0; color: #475569; }
+
+.content-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin: 1rem 0; }
+.card { background: #fff; border: 1px solid #e2e8f0; border-radius: .85rem; padding: .9rem; }
+.card h2 { margin: 0 0 .55rem; font-size: 1rem; }
+.card ul { margin: 0; padding-left: 1rem; display: grid; gap: .4rem; color: #334155; }
+
+.panel { background: #fff; border: 1px solid #e2e8f0; border-radius: .85rem; padding: .9rem; margin-top: .9rem; overflow: auto; }
+.panel h2 { margin: 0 0 .65rem; font-size: 1rem; }
+code { background: #f1f5f9; padding: .15rem .35rem; border-radius: .3rem; }
+
+ table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; border-bottom: 1px solid #eef2f7; padding: .55rem .45rem; font-size: .92rem; }
+th { color: #64748b; font-weight: 700; }
+
+@media (max-width: 980px) {
+  .screen-root { grid-template-columns: 1fr; }
+  .content-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 700px) {
+  .content-grid { grid-template-columns: 1fr; }
+  .screen-header { flex-direction: column; }
+}
